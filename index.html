@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampaignIQ | Marketing Campaign Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="container nav-container">
+
+            <a href="#" class="logo">
+                Campaign<span>IQ</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#analyzer">Analyzer</a>
+                <a href="#results">Results</a>
+                <a href="#history">History</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <button id="themeToggle" class="theme-btn">
+                🌙
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <div class="badge">
+                    📊 Digital Marketing Analytics Tool
+                </div>
+
+                <h1>
+                    Understand Your
+                    <span>Campaign Performance</span>
+                </h1>
+
+                <p>
+                    Analyze your marketing campaigns using real performance
+                    metrics like CTR, CPC, conversion rate, CPA, ROAS and ROI.
+                </p>
+
+                <a href="#analyzer" class="btn primary-btn">
+                    Analyze Campaign →
+                </a>
+
+            </div>
+
+
+            <div class="hero-dashboard">
+
+                <div class="mini-header">
+                    <span>Campaign Overview</span>
+                    <span class="status">● LIVE</span>
+                </div>
+
+                <div class="mini-chart">
+
+                    <div class="chart-bar bar-1"></div>
+                    <div class="chart-bar bar-2"></div>
+                    <div class="chart-bar bar-3"></div>
+                    <div class="chart-bar bar-4"></div>
+                    <div class="chart-bar bar-5"></div>
+                    <div class="chart-bar bar-6"></div>
+                    <div class="chart-bar bar-7"></div>
+
+                </div>
+
+                <div class="mini-stats">
+
+                    <div>
+                        <small>CTR</small>
+                        <strong>5.42%</strong>
+                    </div>
+
+                    <div>
+                        <small>ROAS</small>
+                        <strong>4.8x</strong>
+                    </div>
+
+                    <div>
+                        <small>ROI</small>
+                        <strong>380%</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ANALYZER ================= -->
+
+    <section class="section analyzer-section" id="analyzer">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>CAMPAIGN ANALYZER</span>
+
+                <h2>
+                    Enter Your Campaign
+                    <strong>Data</strong>
+                </h2>
+
+                <p>
+                    Fill in the campaign details below to calculate
+                    important marketing performance metrics.
+                </p>
+
+            </div>
+
+
+            <form id="campaignForm" class="analyzer-form">
+
+                <!-- Campaign Name -->
+
+                <div class="form-group full-width">
+
+                    <label for="campaignName">
+                        Campaign Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="campaignName"
+                        placeholder="Example: Summer Sale Campaign"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Ad Spend -->
+
+                <div class="form-group">
+
+                    <label for="adSpend">
+                        Ad Spend ($)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="adSpend"
+                        placeholder="500"
+                        min="0"
+                        step="0.01"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Impressions -->
+
+                <div class="form-group">
+
+                    <label for="impressions">
+                        Impressions
+                    </label>
+
+                    <input
+                        type="number"
+                        id="impressions"
+                        placeholder="50000"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Clicks -->
+
+                <div class="form-group">
+
+                    <label for="clicks">
+                        Clicks
+                    </label>
+
+                    <input
+                        type="number"
+                        id="clicks"
+                        placeholder="2500"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Leads -->
+
+                <div class="form-group">
+
+                    <label for="leads">
+                        Leads
+                    </label>
+
+                    <input
+                        type="number"
+                        id="leads"
+                        placeholder="150"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Conversions -->
+
+                <div class="form-group">
+
+                    <label for="conversions">
+                        Conversions
+                    </label>
+
+                    <input
+                        type="number"
+                        id="conversions"
+                        placeholder="35"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Revenue -->
+
+                <div class="form-group">
+
+                    <label for="revenue">
+                        Revenue ($)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="revenue"
+                        placeholder="2000"
+                        min="0"
+                        step="0.01"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-actions full-width">
+
+                    <button
+                        type="submit"
+                        class="btn primary-btn"
+                    >
+                        Analyze Campaign 🚀
+                    </button>
+
+                    <button
+                        type="button"
+                        id="loadExample"
+                        class="btn secondary-btn"
+                    >
+                        Load Example
+                    </button>
+
+                    <button
+                        type="reset"
+                        id="clearForm"
+                        class="btn danger-btn"
+                    >
+                        Clear
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= RESULTS ================= -->
+
+    <section
+        class="section results-section"
+        id="results"
+    >
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>PERFORMANCE RESULTS</span>
+
+                <h2>
+                    Campaign
+                    <strong>Metrics</strong>
+                </h2>
+
+                <p id="resultCampaign">
+                    Analyze a campaign to see your results.
+                </p>
+
+            </div>
+
+
+            <div class="metrics-grid">
+
+                <!-- CTR -->
+
+                <div class="metric-card">
+
+                    <div class="metric-icon">
+                        🎯
+                    </div>
+
+                    <div>
+
+                        <p>Click Through Rate</p>
+
+                        <h3 id="ctrResult">
+                            0.00%
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CPC -->
+
+                <div class="metric-card">
+
+                    <div class="metric-icon">
+                        💰
+                    </div>
+
+                    <div>
+
+                        <p>Cost Per Click</p>
+
+                        <h3 id="cpcResult">
+                            $0.00
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Conversion Rate -->
+
+                <div class="metric-card">
+
+                    <div class="metric-icon">
+                        📈
+                    </div>
+
+                    <div>
+
+                        <p>Conversion Rate</p>
+
+                        <h3 id="conversionResult">
+                            0.00%
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CPA -->
+
+                <div class="metric-card">
+
+                    <div class="metric-icon">
+                        🎯
+                    </div>
+
+                    <div>
+
+                        <p>Cost Per Acquisition</p>
+
+                        <h3 id="cpaResult">
+                            $0.00
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ROAS -->
+
+                <div class="metric-card">
+
+                    <div class="metric-icon">
+                        💵
+                    </div>
+
+                    <div>
+
+                        <p>Return On Ad Spend</p>
+
+                        <h3 id="roasResult">
+                            0.00x
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ROI -->
+
+                <div class="metric-card">
+
+                    <div class="metric-icon">
+                        🚀
+                    </div>
+
+                    <div>
+
+                        <p>Return On Investment</p>
+
+                        <h3 id="roiResult">
+                            0.00%
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Performance Status -->
+
+            <div class="performance-box">
+
+                <div>
+
+                    <span class="box-label">
+                        CAMPAIGN PERFORMANCE
+                    </span>
+
+                    <h2 id="performanceTitle">
+                        Waiting for Analysis
+                    </h2>
+
+                    <p id="performanceDescription">
+                        Enter your campaign data above to receive
+                        a performance evaluation.
+                    </p>
+
+                </div>
+
+                <div
+                    id="performanceBadge"
+                    class="performance-badge neutral"
+                >
+                    —
+                </div>
+
+            </div>
+
+
+            <!-- Recommendation -->
+
+            <div class="recommendation">
+
+                <div class="recommendation-icon">
+                    💡
+                </div>
+
+                <div>
+
+                    <span>
+                        SMART RECOMMENDATION
+                    </span>
+
+                    <p id="recommendationText">
+                        Your personalized marketing recommendation
+                        will appear here after analysis.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= HISTORY ================= -->
+
+    <section
+        class="section history-section"
+        id="history"
+    >
+
+        <div class="container">
+
+            <div class="section-heading history-heading">
+
+                <div>
+
+                    <span>CAMPAIGN HISTORY</span>
+
+                    <h2>
+                        Previous
+                        <strong>Analyses</strong>
+                    </h2>
+
+                </div>
+
+                <button
+                    id="clearHistory"
+                    class="btn danger-btn"
+                >
+                    Clear History
+                </button>
+
+            </div>
+
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Campaign</th>
+                            <th>CTR</th>
+                            <th>CPC</th>
+                            <th>CVR</th>
+                            <th>ROAS</th>
+                            <th>ROI</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="historyTable">
+
+                        <tr>
+                            <td
+                                colspan="7"
+                                class="empty-history"
+                            >
+                                No campaigns analyzed yet.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section
+        class="section about-section"
+        id="about"
+    >
+
+        <div class="container about-grid">
+
+            <div>
+
+                <span class="section-label">
+                    ABOUT CAMPAIGNIQ
+                </span>
+
+                <h2>
+                    Make Better Marketing
+                    <strong>Decisions With Data</strong>
+                </h2>
+
+                <p>
+                    CampaignIQ is a beginner-friendly digital marketing
+                    analytics tool designed to help marketers understand
+                    campaign performance using important marketing KPIs.
+                </p>
+
+                <p>
+                    Instead of manually calculating every metric,
+                    enter your campaign data and let the analyzer
+                    calculate everything instantly.
+                </p>
+
+            </div>
+
+
+            <div class="formula-card">
+
+                <h3>
+                    Key Metrics Used
+                </h3>
+
+                <div class="formula">
+                    <strong>CTR</strong>
+                    <span>Clicks ÷ Impressions × 100</span>
+                </div>
+
+                <div class="formula">
+                    <strong>CPC</strong>
+                    <span>Ad Spend ÷ Clicks</span>
+                </div>
+
+                <div class="formula">
+                    <strong>CVR</strong>
+                    <span>Conversions ÷ Clicks × 100</span>
+                </div>
+
+                <div class="formula">
+                    <strong>CPA</strong>
+                    <span>Ad Spend ÷ Conversions</span>
+                </div>
+
+                <div class="formula">
+                    <strong>ROAS</strong>
+                    <span>Revenue ÷ Ad Spend</span>
+                </div>
+
+                <div class="formula">
+                    <strong>ROI</strong>
+                    <span>(Revenue − Spend) ÷ Spend × 100</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container footer-container">
+
+            <div>
+
+                <a href="#" class="logo footer-logo">
+                    Campaign<span>IQ</span>
+                </a>
+
+                <p>
+                    Simple marketing analytics for smarter decisions.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#analyzer">Analyzer</a>
+                <a href="#results">Results</a>
+                <a href="#history">History</a>
+                <a href="#about">About</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 CampaignIQ. Built with HTML, CSS & JavaScript.
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= BACK TO TOP ================= -->
+
+    <button
+        id="topButton"
+        class="top-button"
+    >
+        ↑
+    </button>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
